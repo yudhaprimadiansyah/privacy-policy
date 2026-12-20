@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Tirta</title>
+<meta name="description" content="Tirta keeps your drink log on your phone. No account, no ads, no analytics, no tracking.">
+<style>
+  :root { --paper:#EEF3F3; --ink:#0E2636; --muted:#5C707D; --line:#C9D6DA; --water:#1F6FB2; --coral:#E5533D; --card:#E3EBEC; }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper:#0B1A23; --ink:#DCE8EC; --muted:#8AA0AC; --line:#22394A; --water:#5AA6E0; --coral:#F07A63; --card:#102631; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.65 Georgia,"Noto Serif","Times New Roman",serif; }
+  main { max-width:660px; margin:0 auto; padding:48px 24px 88px; }
+  a { color:var(--water); }
+  .mono { font-family:Consolas,"Noto Sans Mono","SFMono-Regular",monospace; }
+  .kicker { font:13px/1 Consolas,"Noto Sans Mono",monospace; letter-spacing:.2em; text-transform:uppercase; color:var(--coral); }
+  h1 { font-weight:500; font-size:44px; line-height:1.05; margin:14px 0 10px; letter-spacing:-.01em; }
+  h1 span { color:var(--coral); }
+  h2 { font-size:20px; font-weight:600; margin:38px 0 8px; }
+  p, li { margin:0 0 10px; }
+  ul { padding-left:22px; }
+  .meta { font:14px/1.6 Consolas,"Noto Sans Mono",monospace; color:var(--muted); margin-bottom:28px; }
+  .summary { background:var(--card); border-left:3px solid var(--water); padding:16px 20px; border-radius:6px; margin:0 0 8px; }
+  .summary ul { margin:8px 0 0; }
+  table { width:100%; border-collapse:collapse; font-size:15px; margin:8px 0 14px; }
+  th, td { text-align:left; vertical-align:top; padding:8px 10px 8px 0; border-bottom:1px solid var(--line); }
+  th { font:12px/1.4 Consolas,"Noto Sans Mono",monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); font-weight:400; }
+  hr { border:0; border-top:1px solid var(--line); margin:52px 0 18px; }
+  footer { font:13px/1.6 Consolas,"Noto Sans Mono",monospace; color:var(--muted); }
+
+  /* Language switch, no JavaScript needed */
+  .lang { display:flex; gap:8px; margin:0 0 36px; }
+  input[name=lang] { position:absolute; opacity:0; pointer-events:none; }
+  .lang label { font:13px/1 Consolas,"Noto Sans Mono",monospace; letter-spacing:.08em; padding:9px 14px; border:1px solid var(--line); border-radius:999px; cursor:pointer; color:var(--muted); }
+  #l-en:checked ~ .lang label[for=l-en], #l-id:checked ~ .lang label[for=l-id] { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+  #l-en:focus-visible ~ .lang label[for=l-en], #l-id:focus-visible ~ .lang label[for=l-id] { outline:2px solid var(--water); outline-offset:2px; }
+  .doc { display:none; }
+  #l-en:checked ~ .doc-en, #l-id:checked ~ .doc-id { display:block; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  @media print { .lang { display:none; } .doc { display:block !important; } .doc-id { page-break-before:always; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Privacy Policy · Kebijakan Privasi</div>
+  <h1>Tirta<span>.</span></h1>
+  <p class="meta">Effective 20 December 2026 · app version 1.1.0 · id.yudppp.tirta</p>
+
+  <input type="radio" name="lang" id="l-en" checked>
+  <input type="radio" name="lang" id="l-id">
+  <div class="lang" role="group" aria-label="Language">
+    <label for="l-en">English</label>
+    <label for="l-id">Bahasa Indonesia</label>
+  </div>
+
+  <!-- ========================= ENGLISH ========================= -->
+  <article class="doc doc-en" lang="en">
+    <div class="summary">
+      <strong>The short version</strong>
+      <ul>
+        <li>Your drink log and settings are stored only on your phone.</li>
+        <li>Tirta has no server, no account, no ads, no analytics and no trackers.</li>
+        <li>We never collect, sell or share your personal data.</li>
+        <li>Purchases of Tirta Pro are handled by Google Play.</li>
+      </ul>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>Tirta is a water and drink reminder app for Android, published on Google Play under the package name <span class="mono">id.yudppp.tirta</span>. In this policy, "Tirta", "we" and "us" mean the app and its developer. "You" means the person using the app.</p>
+
+    <h2>2. What stays on your phone</h2>
+    <p>To work, Tirta saves the following in the app's private storage on your device:</p>
+    <table>
+      <tr><th>Data</th><th>Why</th></tr>
+      <tr><td>Drink entries: time, amount in ml, drink type</td><td>Show your progress, history and the home-screen widget</td></tr>
+      <tr><td>Answers from the setup questions: body weight, activity level, climate, wake and sleep hours</td><td>Calculate your daily goal and reminder schedule</td></tr>
+      <tr><td>Settings: goal, reminder interval, active hours, fasting mode, cup sizes, custom drinks, sugar and caffeine limits, language</td><td>Remember your preferences</td></tr>
+      <tr><td>Pro trial start date and Pro status</td><td>Run the 5-day trial and unlock Pro features</td></tr>
+    </table>
+    <p>None of this is sent to us or to anyone else. Tirta has no server to send it to. Entries older than about 120 days are deleted automatically. All data is removed when you clear the app's data or uninstall Tirta.</p>
+    <p>Body weight and drink habits can be health-related information. Because they never leave your device, we do not have access to them.</p>
+
+    <h2>3. Backups and exports you create</h2>
+    <p>Tirta can write a backup file (JSON) and, with Pro, a CSV export. You choose where each file is saved using Android's own file picker, for example your phone's Downloads folder or a cloud drive app you already use. Tirta does not upload these files anywhere. Once saved, the file is under your control, and the privacy terms of the place you saved it to apply.</p>
+    <p>When you restore a backup, Tirta reads only the file you pick.</p>
+
+    <h2>4. Tirta Pro purchases</h2>
+    <p>Tirta Pro is a one-time in-app purchase processed entirely by Google Play. Tirta only receives a confirmation from Google Play that your account owns Pro, so it can unlock features and restore them on a new phone. We never receive your name, email address or payment details. Google's handling of your purchase is covered by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+    <p>The 5-day Pro trial needs no card, no account and no sign-up. It is tracked only by a date stored on your phone.</p>
+
+    <h2>5. Permissions</h2>
+    <ul>
+      <li><strong>Notifications</strong>: to show drink reminders.</li>
+      <li><strong>Run at startup</strong>: to set your reminder again after the phone restarts.</li>
+      <li><strong>Internet, network state and Google Play billing</strong>: used only by Google's Play Billing library to show the Pro price and check purchases. Tirta does not send your drink log over the internet.</li>
+    </ul>
+    <p>The motion sensor is used only while the app is open, to tilt the water picture. Sensor readings are not stored.</p>
+
+    <h2>6. Home-screen widget</h2>
+    <p>The widget shows today's total and goal on your home screen, where anyone who looks at your phone can see it. It reads the same on-device data as the app and sends nothing anywhere. Remove the widget if you prefer to keep this private.</p>
+
+    <h2>7. Ads, analytics and third parties</h2>
+    <p>Tirta contains no advertising, no analytics SDK, no crash-reporting SDK and no trackers. We do not sell, rent or share data with third parties. The only third-party service involved is Google Play, for installing the app and processing purchases.</p>
+    <p>Google Play may provide developers with aggregated, anonymous statistics such as install counts and crash reports from users who opted in through their Android settings. These come from Google, not from Tirta, and do not include your drink log.</p>
+
+    <h2>8. Your rights and choices</h2>
+    <p>Because all of your data is on your own device, you are always in control of it. You can view it in the app, edit or delete any entry, export it, back it up, and erase everything by clearing the app's data or uninstalling it. We hold no copy, so there is nothing for us to access, correct or delete on our side. This approach is designed to respect rights under laws such as the EU/UK GDPR, the California CCPA/CPRA and Indonesia's Personal Data Protection Law (UU PDP).</p>
+
+    <h2>9. Children</h2>
+    <p>Tirta is not directed at children under 13 and does not knowingly collect data from anyone.</p>
+
+    <h2>10. Not medical advice</h2>
+    <p>Goals and sugar and caffeine figures in Tirta are general estimates. They are not medical advice. Follow your doctor's advice if you have a condition that limits fluid, sugar or caffeine intake.</p>
+
+    <h2>11. Changes</h2>
+    <p>If this policy changes, we will update the effective date above and publish the new version at this address. Significant changes will also be mentioned in the app's release notes.</p>
+
+    <h2>12. Contact</h2>
+    <p>Questions about privacy: <a href="mailto:EMAIL_KONTAK">EMAIL_KONTAK</a></p>
+  </article>
+
+  <!-- ===================== BAHASA INDONESIA ===================== -->
+  <article class="doc doc-id" lang="id">
+    <div class="summary">
+      <strong>Ringkasnya</strong>
+      <ul>
+        <li>Catatan minum dan pengaturanmu hanya tersimpan di HP-mu.</li>
+        <li>Tirta tidak punya server, akun, iklan, analitik, maupun pelacak.</li>
+        <li>Kami tidak pernah mengumpulkan, menjual, atau membagikan data pribadimu.</li>
+        <li>Pembelian Tirta Pro ditangani Google Play.</li>
+      </ul>
+    </div>
+
+    <h2>1. Siapa kami</h2>
+    <p>Tirta adalah aplikasi pengingat minum air untuk Android yang diterbitkan di Google Play dengan nama paket <span class="mono">id.yudppp.tirta</span>. Dalam kebijakan ini, "Tirta" dan "kami" berarti aplikasi beserta pengembangnya. "Kamu" berarti orang yang memakai aplikasi.</p>
+
+    <h2>2. Data yang tetap di HP-mu</h2>
+    <p>Agar bisa bekerja, Tirta menyimpan data berikut di penyimpanan privat aplikasi pada perangkatmu:</p>
+    <table>
+      <tr><th>Data</th><th>Untuk apa</th></tr>
+      <tr><td>Catatan minum: waktu, jumlah ml, jenis minuman</td><td>Menampilkan progres, riwayat, dan widget layar utama</td></tr>
+      <tr><td>Jawaban kuisioner awal: berat badan, tingkat aktivitas, iklim, jam bangun dan tidur</td><td>Menghitung target harian dan jadwal pengingat</td></tr>
+      <tr><td>Pengaturan: target, jarak pengingat, jam aktif, mode puasa, ukuran gelas, minuman buatan sendiri, batas gula dan kafein, bahasa</td><td>Mengingat preferensimu</td></tr>
+      <tr><td>Tanggal mulai uji coba Pro dan status Pro</td><td>Menjalankan uji coba 5 hari dan membuka fitur Pro</td></tr>
+    </table>
+    <p>Semua data itu tidak dikirim ke kami atau ke siapa pun, karena Tirta memang tidak punya server. Catatan yang lebih tua dari sekitar 120 hari dihapus otomatis. Semua data terhapus saat kamu menghapus data aplikasi atau mencopot Tirta.</p>
+    <p>Berat badan dan kebiasaan minum bisa tergolong informasi kesehatan. Karena tidak pernah keluar dari perangkatmu, kami tidak memiliki akses ke data tersebut.</p>
+
+    <h2>3. Cadangan dan ekspor yang kamu buat</h2>
+    <p>Tirta bisa menulis berkas cadangan (JSON) dan, di Pro, berkas ekspor CSV. Kamu sendiri yang memilih lokasi penyimpanannya lewat pemilih berkas bawaan Android, misalnya folder Download atau aplikasi penyimpanan awan yang sudah kamu pakai. Tirta tidak mengunggah berkas itu ke mana pun. Setelah tersimpan, berkas sepenuhnya di bawah kendalimu, dan ketentuan privasi tempat penyimpanan tersebut yang berlaku.</p>
+    <p>Saat memulihkan cadangan, Tirta hanya membaca berkas yang kamu pilih.</p>
+
+    <h2>4. Pembelian Tirta Pro</h2>
+    <p>Tirta Pro adalah pembelian dalam aplikasi sekali bayar yang diproses sepenuhnya oleh Google Play. Tirta hanya menerima konfirmasi dari Google Play bahwa akunmu memiliki Pro, agar fitur bisa dibuka dan dipulihkan di HP baru. Kami tidak pernah menerima nama, alamat email, atau data pembayaranmu. Pemrosesan pembelian oleh Google tunduk pada <a href="https://policies.google.com/privacy?hl=id" rel="noopener">Kebijakan Privasi Google</a>.</p>
+    <p>Uji coba Pro 5 hari tidak memerlukan kartu, akun, atau pendaftaran. Uji coba hanya dicatat lewat tanggal yang tersimpan di HP-mu.</p>
+
+    <h2>5. Izin yang dipakai</h2>
+    <ul>
+      <li><strong>Notifikasi</strong>: untuk menampilkan pengingat minum.</li>
+      <li><strong>Berjalan saat HP dinyalakan</strong>: untuk memasang ulang pengingat setelah HP restart.</li>
+      <li><strong>Internet, status jaringan, dan tagihan Google Play</strong>: hanya dipakai pustaka Play Billing milik Google untuk menampilkan harga Pro dan memeriksa pembelian. Tirta tidak mengirim catatan minummu lewat internet.</li>
+    </ul>
+    <p>Sensor gerak hanya dipakai saat aplikasi terbuka, untuk memiringkan gambar air. Bacaan sensor tidak disimpan.</p>
+
+    <h2>6. Widget layar utama</h2>
+    <p>Widget menampilkan total dan target hari ini di layar utama, sehingga bisa terlihat oleh siapa pun yang melihat HP-mu. Widget membaca data yang sama di perangkat dan tidak mengirim apa pun. Hapus widget jika kamu ingin informasi ini tetap pribadi.</p>
+
+    <h2>7. Iklan, analitik, dan pihak ketiga</h2>
+    <p>Tirta tidak memuat iklan, SDK analitik, SDK pelaporan crash, maupun pelacak. Kami tidak menjual, menyewakan, atau membagikan data kepada pihak ketiga. Satu-satunya layanan pihak ketiga yang terlibat adalah Google Play, untuk memasang aplikasi dan memproses pembelian.</p>
+    <p>Google Play dapat memberi pengembang statistik agregat dan anonim, misalnya jumlah instalasi dan laporan crash dari pengguna yang mengizinkannya di pengaturan Android. Data itu berasal dari Google, bukan dari Tirta, dan tidak berisi catatan minummu.</p>
+
+    <h2>8. Hak dan pilihanmu</h2>
+    <p>Karena semua datamu ada di perangkatmu sendiri, kendali selalu ada padamu. Kamu bisa melihatnya di aplikasi, mengubah atau menghapus catatan mana pun, mengekspor, mencadangkan, dan menghapus semuanya dengan menghapus data aplikasi atau mencopotnya. Kami tidak menyimpan salinan apa pun, jadi tidak ada data di pihak kami untuk diakses, dikoreksi, atau dihapus. Cara ini dirancang untuk menghormati hak-hakmu menurut Undang-Undang Pelindungan Data Pribadi (UU PDP), GDPR Uni Eropa/Inggris, dan CCPA/CPRA California.</p>
+
+    <h2>9. Anak-anak</h2>
+    <p>Tirta tidak ditujukan untuk anak di bawah 13 tahun dan tidak dengan sengaja mengumpulkan data dari siapa pun.</p>
+
+    <h2>10. Bukan saran medis</h2>
+    <p>Target minum serta angka gula dan kafein di Tirta adalah perkiraan umum, bukan saran medis. Ikuti saran dokter jika kamu punya kondisi yang membatasi asupan cairan, gula, atau kafein.</p>
+
+    <h2>11. Perubahan</h2>
+    <p>Jika kebijakan ini berubah, kami akan memperbarui tanggal berlaku di atas dan menerbitkan versi baru di alamat ini. Perubahan penting juga akan disebutkan di catatan rilis aplikasi.</p>
+
+    <h2>12. Kontak</h2>
+    <p>Pertanyaan soal privasi: <a href="mailto:EMAIL_KONTAK">EMAIL_KONTAK</a></p>
+  </article>
+
+  <hr>
+  <footer>Tirta · <a href="terms-of-use.html">Terms of Use / Ketentuan Penggunaan</a></footer>
+</main>
+<script>
+  // Pilih Bahasa Indonesia otomatis bila browser memakai bahasa Indonesia.
+  if ((navigator.language || "").toLowerCase().startsWith("id") && !location.hash) document.getElementById("l-id").checked = true;
+  if (location.hash === "#id") document.getElementById("l-id").checked = true;
+</script>
+</body>
+</html>
